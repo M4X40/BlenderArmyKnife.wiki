@@ -40,6 +40,7 @@ Currently Being Worked On
 -------------------------
 
  - [/] Optimizations and bug fixes
+ - [/] Extend documentation, especially for each individual script
 
 Not in progress
 ---------------
