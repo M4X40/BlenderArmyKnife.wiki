@@ -1,6 +1,6 @@
 **BlenderArmyKnife** is a program that lets you copy useful Blender v3 scripts at the press of a button.
 
-This **ONLY** works with Windows, due to use of the ``win32clipboard`` module.
+This is **ONLY KNOWN TO WORK ON WINDOWS**. Testing for MacOS and various linux distros will happen along the road.
 
 .. contents::
 
@@ -22,11 +22,11 @@ How to use
 How to build
 ============
 
-1.  Download the ``pyinstaller`` module with ``>  pip install pyinstaller`` in Command Prompt.
-2.  Run the build.bat file (coming soon) with the python file and icon in the same directory.
-3.  Profit.
-
-The icon should be 256x256 and in ``.ico`` format. However, you can remove ``--icon icon.ico`` from the end of the batch file to not use an icon
+1.  Clone the repository either with the button or with ``>  git clone https://github.com/M4X40/BlenderArmyKnife/``.
+2.  Open the solution in Visual Studio 2022.
+3.  Make whatever changes you want/need to.
+4.  ``CTRL + SHIFT + B`` to build to an exe (outputs to ``\BlenderArmyKnife\bin\Debug\BlenderArmyKnife.exe``)
+5.  Profit.
 
 Future Plans
 ============
@@ -34,15 +34,17 @@ Future Plans
 Completed Projects
 ------------------
 
- - [+] Nothing
+ - [+] Main functionality
 
 Currently Being Worked On
 -------------------------
 
  - [/] Optimizations and bug fixes
  - [/] Extend documentation, especially for each individual script
+ - [/] UI Overhaul
 
 Not in progress
 ---------------
 
  - [X] Settings
+ - [X] Script Preview
