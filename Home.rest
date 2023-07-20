@@ -1,4 +1,4 @@
-**BlenderArmyKnife** is a program that lets you copy useful Blender v3 scripts at the press of a button.
+**BlenderArmyKnife** is a program that lets you copy useful Blender 3 scripts at the press of a button.
 
 This is **ONLY KNOWN TO WORK ON WINDOWS**. Testing for MacOS and various linux distros will happen along the road.
 
